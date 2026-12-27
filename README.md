@@ -61,3 +61,15 @@ Do not force one visual identity or component library across unrelated products.
 ## Important distinction
 
 A GitHub repository containing these instructions does not itself install the skill into ChatGPT or every development environment. The official CLI must be installed in each environment that needs it. The global option applies only to the environment in which the command is run.
+
+
+## Install the complete skill into this repository
+
+A GitHub Actions workflow is provided to generate the complete Universal skill bundle and commit it under `.agents/skills/ui-ux-pro-max/`.
+
+1. Open the [Install or refresh UI UX Pro Max workflow](https://github.com/ukaeke-stack/omega-ui-ux-design-system/actions/workflows/install-ui-ux-pro-max.yml).
+2. Select **Run workflow**.
+3. Keep branch `main` and version `2.15.0`, then run it.
+4. Confirm the workflow succeeds. It verifies the generated skill and runs a sample design search before committing the files.
+
+The workflow is manually triggered so the repository does not unexpectedly rewrite its skill bundle on every ordinary push. The version input allows a later, deliberate upgrade.
