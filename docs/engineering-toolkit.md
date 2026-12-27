@@ -11,6 +11,11 @@ This repository is the central, version-controlled source for reusable agent ski
 | Advanced code review | .agents/skills/engineering-code-review/ | Evidence-led diff review and actionable findings |
 | Performance engineering | .agents/skills/engineering-performance/ | Measurement-led profiling and optimization |
 | Architecture and database engineering | .agents/skills/engineering-architecture-database/ | System boundaries, API contracts, schemas, migrations, and persistence |
+| Accessibility engineering | .agents/skills/engineering-accessibility/ | WCAG-informed accessibility audits and remediation |
+| CI/CD and release engineering | .agents/skills/engineering-cicd-release/ | Secure pipelines, build verification, release and rollback |
+| Observability and SRE | .agents/skills/engineering-observability-sre/ | Logs, metrics, traces, SLOs, alerting, incident response |
+| Technical documentation | .agents/skills/engineering-documentation/ | Accurate API docs, onboarding, ADRs, runbooks, changelogs |
+| Mobile application engineering | .agents/skills/engineering-mobile-development/ | Android/iOS lifecycle, offline behavior, security, device QA |
 
 ## Usage policy
 
