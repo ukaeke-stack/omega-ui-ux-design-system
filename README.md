@@ -73,3 +73,18 @@ A GitHub Actions workflow is provided to generate the complete Universal skill b
 4. Confirm the workflow succeeds. It verifies the generated skill and runs a sample design search before committing the files.
 
 The workflow is manually triggered so the repository does not unexpectedly rewrite its skill bundle on every ordinary push. The version input allows a later, deliberate upgrade.
+
+
+## Reuse in another application repository
+
+For each application, install a project-local copy of the skill from that application's repository root:
+
+```bash
+npm exec --yes --package=ui-ux-pro-max-cli@2.15.0 -- uipro init --ai universal
+```
+
+Alternatively, copy `scripts/install-project.sh` from this repository into the target repository and run it there. Set `UIPRO_VERSION` to deliberately select another published CLI version.
+
+For a development machine where the skill should be available across projects, run `scripts/install-global.sh` from this repository (or run the two official global commands directly). Global installation affects only the machine/environment where it is executed.
+
+The repository copy is version-pinned and committed for traceability. Project-local installations should be refreshed deliberately when the shared version is updated; do not assume that changes to this repository automatically update copies in other application repositories.
